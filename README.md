@@ -181,6 +181,22 @@ deploy-tool myscript.py mytool -t /usr/local/bin
 
 ---
 
+## 📁 Project Structure
+
+```text
+deploy_tool/
+├── deploy_tool/
+│   ├── __init__.py       # Package exports & version
+│   ├── cli.py            # Argument parser & CLI entrypoint
+│   └── core.py           # File detection, shebang injection, chmod & symlinking
+├── examples/             # Sample Python and shell scripts
+├── tests/                # Unit test suite
+├── main.py               # Standalone script runner
+└── pyproject.toml        # Packaging & console_scripts metadata
+```
+
+---
+
 ## 🧪 Running Tests
 
 The test suite covers file type detection, shebang injection, permission management, symlinking, overwrite handling, dry-run mode, and error handling.
